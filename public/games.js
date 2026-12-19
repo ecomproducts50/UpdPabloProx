@@ -11,7 +11,7 @@ const LIBS = [
 const GCACHE = "nova-prox-gamecache-";
 const GSANDBOX = "allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-pointer-lock allow-downloads allow-presentation";
 const SAFE_FILE = /^[A-Za-z0-9._-]+$/;
-let games = [], gLoading = null, playing = null, playCompat = false, playTok = 0;
+let games = [], gExtra = "", gLoading = null, playing = null, playCompat = false, playTok = 0;
 
 async function getText(urls, ms) {
   let last;
@@ -75,7 +75,8 @@ function filterGames() {
     const show = (lib === "all" || g.lib === lib) && (!q || g.name.toLowerCase().includes(q));
     g.el.hidden = !show; if (show) n++;
   }
-  $("gcount").textContent = !games.length ? $("gcount").textContent : n ? n + (n === 1 ? " game" : " games") : "No games match.";
+  if (!games.length) return;
+  $("gcount").textContent = (n ? n + (n === 1 ? " game" : " games") : "No games match.") + gExtra;
 }
 function ensureGames() {
   if (games.length || gLoading) return;
@@ -89,8 +90,8 @@ function ensureGames() {
     $("ggrid").textContent = ""; $("ggrid").appendChild(frag);
     games = all;
     const failed = LIBS.filter((l, i) => res[i].status !== "fulfilled").map((l) => l.name);
+    gExtra = failed.length ? ". Couldn't load: " + failed.join(", ") + "." : "";
     filterGames();
-    if (failed.length) $("gcount").textContent += ". Couldn't load: " + failed.join(", ") + ".";
   }).catch(() => {
     $("gcount").textContent = "Couldn't load the games. Check your connection and try again.";
     $("gretryrow").hidden = false;

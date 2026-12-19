@@ -20,7 +20,7 @@ const hasSite = existsSync(join(publicPath, "index.html"));
 if (!hasSite) console.error("public/index.html is missing. The public folder must sit next to server.js in the repo root.");
 
 // Visit /healthz to check that this server (and not the host's own router) is answering.
-const BUILD = "2026-12-18.6";
+const BUILD = "2026-12-18.7";
 app.get("/healthz", (req, res) => res.type("text").send(hasSite ? "ok, build " + BUILD : "running, but the public folder is missing"));
 
 // Our files first, so public/uv/uv.config.js and public/uv/sw.js override Ultraviolet's defaults.
