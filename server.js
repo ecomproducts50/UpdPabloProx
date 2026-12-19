@@ -20,7 +20,7 @@ const hasSite = existsSync(join(publicPath, "index.html"));
 if (!hasSite) console.error("public/index.html is missing. The public folder must sit next to server.js in the repo root.");
 
 // Visit /healthz to check that this server (and not the host's own router) is answering.
-const BUILD = "2026-12-18.4";
+const BUILD = "2026-12-18.6";
 app.get("/healthz", (req, res) => res.type("text").send(hasSite ? "ok, build " + BUILD : "running, but the public folder is missing"));
 
 // Our files first, so public/uv/uv.config.js and public/uv/sw.js override Ultraviolet's defaults.
@@ -51,7 +51,7 @@ server.on("upgrade", (req, socket, head) => {
 
 // Most hosts pass PORT. Some panel hosts pass SERVER_PORT instead.
 const port = Number(process.env.PORT || process.env.SERVER_PORT) || 8080;
-server.listen({ port, host: "0.0.0.0" }, () => console.log("Pablo Prox listening on port " + port));
+server.listen({ port, host: "0.0.0.0" }, () => console.log("Pablo listening on port " + port));
 
 const stop = () => { server.close(); process.exit(0); };
 process.on("SIGINT", stop);

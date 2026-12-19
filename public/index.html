@@ -427,7 +427,7 @@ body.dark .msg.ok{color:#6fdc8c}
 <canvas id="sky"></canvas>
 
 <main>
-  <div class="title-wrap"><h1>Pablo Prox</h1><p class="tag">Pablooooo</p></div>
+  <div class="title-wrap"><h1>Pablo</h1><p class="tag">Pablooooo</p></div>
   <form id="form" autocomplete="off">
     <label class="search">
       <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
@@ -455,7 +455,7 @@ body.dark .msg.ok{color:#6fdc8c}
     <button type="button" id="sback" title="Back"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></button>
     <button type="button" id="sfwd" title="Forward" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
     <button type="button" id="sreload" title="Reload"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></button>
-    <input id="surl" type="text" value="PabloProx/Settings" readonly aria-label="Address bar">
+    <input id="surl" type="text" value="Pablo/Settings" readonly aria-label="Address bar">
     <button type="button" id="sbm" title="Bookmark" disabled><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></button>
     <button type="button" id="setclose" title="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
   </form>
@@ -468,7 +468,7 @@ body.dark .msg.ok{color:#6fdc8c}
 <section class="scard"><h3><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>Hide this page</h3><div class="row2"><button type="button" id="launchBlank" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>Open in about:blank</button><button type="button" id="launchBlob" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>Open as blob</button></div><div class="srow"><span class="l"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg>Auto-launch about:blank on first click</span><input type="checkbox" data-k="autoBlank"></div><div class="srow"><span class="l"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Leave this tab on the panic URL after launching</span><input type="checkbox" data-k="redirectAfter"></div><div class="srow"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Anti-redirect: ask before closing, reloading or leaving, and stop pages from sending this tab elsewhere</span><input type="checkbox" data-k="leavePrompt"></div><div class="srow"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>Prompt style</span><select data-k="leaveStyle"><option value="browser">Regular: "Leave site? Changes you made may not be saved."</option><option value="unsaved">Other: "Leave without saving changes?" box on Back and reload keys</option></select></div><p class="msg info">Chrome shows its prompt only after you have clicked on the page once.</p><p id="launchmsg" class="msg"></p></section>
 <section class="scard"><h3><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.3 3.9L1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0zM12 9v4M12 17h.01"/></svg>Panic key</h3><div class="srow"><span class="l"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 2l-2 2m-7.6 7.6a5.5 5.5 0 1 1-7.8 7.8 5.5 5.5 0 0 1 7.8-7.8zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>Key</span><span class="pk"><input id="panicbox" type="text" readonly placeholder="Click, then press a key"><button type="button" id="panicclear" class="sbtn">Clear</button></span></div><label class="sf"><span class="l"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg>Panic redirect URL</span><input type="text" data-k="panicUrl" placeholder="https://classroom.google.com"></label></section>
 <section class="scard"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Proxy</h3><div class="srow"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>Use proxy</span><input type="checkbox" data-k="proxy"></div><div class="srow"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Primary proxy</span><select data-k="primary"><option value="uv">Ultraviolet</option><option value="scramjet">Scramjet</option></select></div><div class="srow"><span class="l"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3l4 4-4 4M3 7h18M7 21l-4-4 4-4M21 17H3"/></svg>Switch to the other one if the primary glitches</span><input type="checkbox" data-k="fallback"></div><p id="proxyinfo" class="msg info"></p><div class="row2"><button type="button" id="fixconn" class="sbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.5-5.8M20 4v5h-5"/></svg>Fix connection</button><button type="button" id="cleardata" class="sbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"/></svg>Clear site data</button></div><p id="proxymsg" class="msg" role="status"></p></section>
-<section class="scard"><h3><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></svg>Data</h3><div class="row2"><button type="button" id="clearbm" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></svg>Clear bookmarks</button><button type="button" id="resetset" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reset settings</button></div><p class="msg info">Build 2026-12-18.4</p></section>
+<section class="scard"><h3><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></svg>Data</h3><div class="row2"><button type="button" id="clearbm" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6M10 11v6M14 11v6"/></svg>Clear bookmarks</button><button type="button" id="resetset" class="sbtn"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8M3 3v5h5"/></svg>Reset settings</button></div><p class="msg info">Build 2026-12-18.6</p></section>
 </div>
   </div>
 </div>
@@ -476,7 +476,7 @@ body.dark .msg.ok{color:#6fdc8c}
   <form class="bar" onsubmit="return false" autocomplete="off">
     <button type="button" id="gback" title="Back"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg></button>
     <button type="button" id="greload" class="gonly" title="Reload"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-2.5-5.8"/><path d="M20 4v5h-5"/></svg></button>
-    <input id="gurl" type="text" value="PabloProx/Games" readonly aria-label="Address bar">
+    <input id="gurl" type="text" value="Pablo/Games" readonly aria-label="Address bar">
     <button type="button" id="gcompat" class="gonly" aria-pressed="false" title="Compatibility mode: lets a game save its progress. Only turn it on if a game will not start or save."><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></button>
     <button type="button" id="gfull" class="gonly" title="Full screen"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5"/></svg></button>
     <button type="button" id="gclose" title="Close"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#000" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
@@ -885,249 +885,26 @@ $("bm").addEventListener("click", () => {
   } catch (err) {}
 });
 
-/* Games page: every game from the libraries below, as a grid of covers. Games open right here, directly, not through the proxy. */
-const LIBS = [
-  {
-    id: "gn", name: "GN Math",
-    zones: ["https://cdn.jsdelivr.net/gh/gn-math/assets@main/zones.json", "https://raw.githubusercontent.com/gn-math/assets/main/zones.json"],
-    covers: ["https://cdn.jsdelivr.net/gh/gn-math/covers@main", "https://raw.githubusercontent.com/gn-math/covers/main"],
-    pages: ["https://cdn.jsdelivr.net/gh/gn-math/html@main", "https://raw.githubusercontent.com/gn-math/html/main"]
-  }
-];
-const GCACHE = "nova-prox-gamecache-";
-const GSANDBOX = "allow-scripts allow-forms allow-popups allow-popups-to-escape-sandbox allow-modals allow-pointer-lock allow-downloads allow-presentation";
-const SAFE_FILE = /^[A-Za-z0-9._-]+$/;
-let games = [], gLoading = null, playing = null, playCompat = false, playTok = 0;
-
-async function getText(urls, ms) {
-  let last;
-  for (const u of urls) {
-    const ac = new AbortController(), t = setTimeout(() => ac.abort(), ms);
-    try {
-      const r = await fetch(u, { signal: ac.signal, referrerPolicy: "no-referrer" });
-      if (!r.ok) throw new Error("HTTP " + r.status);
-      return await r.text();
-    } catch (e) { last = e; } finally { clearTimeout(t); }
-  }
-  throw last || new Error("failed");
+/* Games page. Its code is a separate file, games.js, that only loads the first time Games is opened (pressing the button, or loading /g). */
+let gamesCode = null;
+const loadGames = () => gamesCode || (gamesCode = loadScript("/games.js").catch((e) => { gamesCode = null; throw e; }));
+function openGames() {
+  document.body.classList.add("gopen"); $("games").hidden = false;
+  if (!window.__gamesLoaded) { $("gcount").textContent = "Loading games…"; $("gretryrow").hidden = true; }
+  loadGames().then(() => ensureGames()).catch(() => { $("gcount").textContent = "Couldn't load the games. Check your connection and try again."; $("gretryrow").hidden = false; });
 }
-/* The catalog is data from the web, so only plain strings and safe file names are kept. */
-function parseLib(lib, list) {
-  const out = [], pre = "{HTML_URL}/", cpre = "{COVER_URL}/";
-  if (!Array.isArray(list)) return out;
-  for (const z of list) {
-    if (!z || typeof z.name !== "string" || typeof z.url !== "string" || typeof z.cover !== "string") continue;
-    if (!z.url.startsWith(pre) || !z.cover.startsWith(cpre)) continue;
-    const page = z.url.slice(pre.length), cover = z.cover.slice(cpre.length);
-    if (!SAFE_FILE.test(page) || !SAFE_FILE.test(cover) || page.includes("..") || cover.includes("..")) continue;
-    const name = z.name.trim().slice(0, 80);
-    if (!name || name.startsWith("[!]")) continue;
-    out.push({ lib: lib.id, libName: lib.name, name, covers: lib.covers.map((b) => b + "/" + cover), pages: lib.pages.map((b) => b + "/" + page) });
-  }
-  return out;
-}
-async function loadLib(lib) {
-  let cached = null;
-  try { cached = JSON.parse(localStorage.getItem(GCACHE + lib.id)); } catch (e) {}
-  const okCache = cached && Array.isArray(cached.d);
-  if (okCache && Date.now() - cached.t < 12 * 36e5) { const a = parseLib(lib, cached.d); if (a.length) return a; }
-  try {
-    const list = JSON.parse(await getText(lib.zones, 20000));
-    const items = parseLib(lib, list);
-    if (!items.length) throw new Error("empty list");
-    try { localStorage.setItem(GCACHE + lib.id, JSON.stringify({ t: Date.now(), d: list.filter((z) => z && typeof z.name === "string").map((z) => ({ name: z.name, cover: z.cover, url: z.url })) })); } catch (e) {}
-    return items;
-  } catch (e) {
-    if (okCache) { const a = parseLib(lib, cached.d); if (a.length) return a; }
-    throw e;
-  }
-}
-function makeCard(g) {
-  const b = document.createElement("button"); b.type = "button"; b.className = "gcard"; b.title = g.name;
-  const ph = document.createElement("span"); ph.className = "gph"; ph.textContent = (g.name.match(/[A-Za-z0-9]/) || ["?"])[0].toUpperCase();
-  const img = document.createElement("img"); img.alt = ""; img.loading = "lazy"; img.decoding = "async"; img.referrerPolicy = "no-referrer"; img.draggable = false;
-  let i = 0;
-  img.addEventListener("error", () => { if (++i < g.covers.length) img.src = g.covers[i]; else img.remove(); });
-  img.src = g.covers[0];
-  const n = document.createElement("span"); n.className = "gname"; n.textContent = g.name;
-  b.append(ph, img, n);
-  b.addEventListener("click", () => playGame(g, false));
-  return b;
-}
-function filterGames() {
-  const lib = $("glib").value, q = $("gsearch").value.trim().toLowerCase();
-  let n = 0;
-  for (const g of games) {
-    const show = (lib === "all" || g.lib === lib) && (!q || g.name.toLowerCase().includes(q));
-    g.el.hidden = !show; if (show) n++;
-  }
-  $("gcount").textContent = !games.length ? $("gcount").textContent : n ? n + (n === 1 ? " game" : " games") : "No games match.";
-}
-function ensureGames() {
-  if (games.length || gLoading) return;
-  $("gcount").textContent = "Loading games…"; $("gretryrow").hidden = true;
-  gLoading = Promise.allSettled(LIBS.map(loadLib)).then((res) => {
-    const all = res.flatMap((r) => (r.status === "fulfilled" ? r.value : []));
-    if (!all.length) throw new Error("none");
-    all.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: "base", numeric: true }));
-    const frag = document.createDocumentFragment();
-    for (const g of all) { g.el = makeCard(g); frag.appendChild(g.el); }
-    $("ggrid").textContent = ""; $("ggrid").appendChild(frag);
-    games = all;
-    const failed = LIBS.filter((l, i) => res[i].status !== "fulfilled").map((l) => l.name);
-    filterGames();
-    if (failed.length) $("gcount").textContent += ". Couldn't load: " + failed.join(", ") + ".";
-  }).catch(() => {
-    $("gcount").textContent = "Couldn't load the games. Check your connection and try again.";
-    $("gretryrow").hidden = false;
-  }).finally(() => { gLoading = null; });
-}
-function gmsg(text) { const m = $("gmsg"); m.textContent = text || ""; m.hidden = !text; }
-/* Runs first inside every game frame. The frame is sandboxed (no same-origin), so storage/cookies/IndexedDB throw
-   and third-party scripts (ads, analytics) fail with a masked "Script error." that Unity turns into a popup. */
-function gameShim() {
-  var swallow = function (e) { try { e.stopImmediatePropagation(); e.preventDefault(); } catch (x) {} };
-  addEventListener("error", function (e) {
-    if (e && e.message === "Script error." && !e.filename && !e.lineno && !e.error) swallow(e);
-  }, true);
-  addEventListener("unhandledrejection", function (e) {
-    var r = e && e.reason;
-    if (r && (r.name === "SecurityError" || /operation is insecure|sandboxed/i.test(String(r.message || r)))) swallow(e);
-  }, true);
-  function memStore() {
-    var d = Object.create(null);
-    var api = {
-      getItem: function (k) { k = String(k); return k in d ? d[k] : null; },
-      setItem: function (k, v) { d[String(k)] = String(v); },
-      removeItem: function (k) { delete d[String(k)]; },
-      clear: function () { d = Object.create(null); },
-      key: function (i) { var ks = Object.keys(d); return i >= 0 && i < ks.length ? ks[i] : null; }
-    };
-    return new Proxy({}, {
-      get: function (t, k) { if (typeof k === "symbol") return undefined; if (k === "length") return Object.keys(d).length; if (k in api) return api[k]; return k in d ? d[k] : undefined; },
-      set: function (t, k, v) { d[String(k)] = String(v); return true; },
-      deleteProperty: function (t, k) { delete d[String(k)]; return true; },
-      has: function (t, k) { return k in api || k in d; },
-      ownKeys: function () { return Object.keys(d); },
-      getOwnPropertyDescriptor: function (t, k) { return k in d ? { value: d[k], enumerable: true, configurable: true, writable: true } : undefined; }
-    });
-  }
-  ["localStorage", "sessionStorage"].forEach(function (n) {
-    var bad = false;
-    try { void window[n].length; } catch (e) { bad = true; }
-    if (bad) { var m = memStore(); try { Object.defineProperty(window, n, { configurable: true, get: function () { return m; } }); } catch (e) {} }
-  });
-  var badCookie = false;
-  try { void document.cookie; } catch (e) { badCookie = true; }
-  if (badCookie) {
-    var jar = Object.create(null);
-    try {
-      Object.defineProperty(document, "cookie", {
-        configurable: true,
-        get: function () { return Object.keys(jar).map(function (k) { return k + "=" + jar[k]; }).join("; "); },
-        set: function (v) {
-          var parts = String(v).split(";"), kv = parts[0], i = kv.indexOf("=");
-          var name = (i < 0 ? "" : kv.slice(0, i)).trim(), val = i < 0 ? kv : kv.slice(i + 1), gone = false;
-          for (var j = 1; j < parts.length; j++) {
-            var a = parts[j].trim().toLowerCase();
-            if (a.indexOf("expires=") === 0 && Date.parse(parts[j].trim().slice(8)) < Date.now()) gone = true;
-            if (a.indexOf("max-age=") === 0 && parseInt(a.slice(8), 10) <= 0) gone = true;
-          }
-          if (gone) delete jar[name]; else jar[name] = val;
-        }
-      });
-    } catch (e) {}
-  }
-  /* Games are shown from srcdoc, so document.URL is "about:srcdoc" and new URL(path, document.URL) throws
-     (this is what breaks the Unity loader). Report the game's own base address instead. */
-  try {
-    var realURL = Object.getOwnPropertyDescriptor(Document.prototype, "URL").get;
-    Object.defineProperty(document, "URL", { configurable: true, get: function () { var b = document.baseURI; return /^https?:/i.test(b) ? b : realURL.call(document); } });
-  } catch (e) {}
-  var opaque = false;
-  try { opaque = self.origin === "null"; } catch (e) {}
-  /* IndexedDB isn't available to a sandboxed frame. Games that need it (Unity/Emscripten) cope with a clean
-     "can't open" error but crash on a thrown SecurityError, so hand them a version that always reports failure. */
-  var noIDB = opaque;
-  try { void window.indexedDB; } catch (e) { noIDB = true; }
-  if (noIDB) {
-    var failedOpen = function () {
-      var r = { result: undefined, readyState: "pending", onsuccess: null, onerror: null, onupgradeneeded: null, onblocked: null, ls: {} };
-      r.addEventListener = function (t, f) { (r.ls[t] = r.ls[t] || []).push(f); };
-      r.removeEventListener = function () {};
-      r.dispatchEvent = function () { return true; };
-      setTimeout(function () {
-        r.readyState = "done";
-        try { r.error = new DOMException("IndexedDB is not available in this frame.", "UnknownError"); } catch (e) { r.error = new Error("IndexedDB is not available in this frame."); }
-        var ev = { type: "error", target: r, currentTarget: r, preventDefault: function () {}, stopPropagation: function () {} };
-        if (typeof r.onerror === "function") r.onerror.call(r, ev);
-        (r.ls.error || []).forEach(function (f) { try { f.call(r, ev); } catch (e) {} });
-      }, 0);
-      return r;
-    };
-    var fake = {
-      open: failedOpen, deleteDatabase: failedOpen,
-      databases: function () { return Promise.resolve([]); },
-      cmp: function (a, b) { return a < b ? -1 : a > b ? 1 : 0; }
-    };
-    try { Object.defineProperty(window, "indexedDB", { configurable: true, get: function () { return fake; } }); } catch (e) {}
-  }
-  var noCaches = opaque;
-  try { void window.caches; } catch (e) { noCaches = true; }
-  if (noCaches) { try { Object.defineProperty(window, "caches", { configurable: true, value: undefined }); } catch (e) {} }
-}
-function prepGame(html) {
-  html = html.replace(/<script\b[^>]*\bsrc\s*=\s*["']?(?:https?:)?\/\/(?:www\.)?(?:googletagmanager|google-analytics)\.com[^>]*>\s*<\/script>/gi, "");
-  return "<script>(" + gameShim.toString() + ")();<\/script>" + html;
-}
-async function playGame(g, compat) {
-  const tok = ++playTok, f = $("gframe");
-  playing = g; playCompat = !!compat;
-  $("gurl").value = "PabloProx/Games/" + g.name;
-  $("gcompat").setAttribute("aria-pressed", String(playCompat));
-  $("games").classList.add("playing");
-  f.removeAttribute("srcdoc"); f.src = "about:blank";
-  gmsg("Loading " + g.name + "…");
-  try {
-    const html = await getText(g.pages, 90000);
-    if (tok !== playTok) return;
-    f.setAttribute("sandbox", GSANDBOX + (playCompat ? " allow-same-origin" : ""));
-    f.srcdoc = prepGame(html);
-  } catch (e) {
-    if (tok === playTok) gmsg("Couldn't load " + g.name + ". Check your connection, then press reload.");
-  }
-}
-function stopGame() {
-  playTok++; playing = null; playCompat = false;
-  const f = $("gframe"); f.removeAttribute("srcdoc"); f.src = "about:blank"; f.setAttribute("sandbox", GSANDBOX);
-  gmsg(""); $("gurl").value = "PabloProx/Games";
-  $("games").classList.remove("playing");
-  if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-}
-function openGames() { document.body.classList.add("gopen"); $("games").hidden = false; ensureGames(); }
-function closeGames() { stopGame(); $("games").hidden = true; document.body.classList.remove("gopen"); }
-$("glib").append(...LIBS.map((l) => { const o = document.createElement("option"); o.value = l.id; o.textContent = l.name; return o; }));
-$("glib").addEventListener("change", filterGames);
-$("gsearch").addEventListener("input", filterGames);
-$("gretry").addEventListener("click", ensureGames);
+function closeGames() { if (window.__gamesLoaded) stopGame(); $("games").hidden = true; document.body.classList.remove("gopen"); }
 $("gamesbtn").addEventListener("click", openGames);
+$("gretry").addEventListener("click", openGames);
 $("gclose").addEventListener("click", closeGames);
-$("gback").addEventListener("click", () => (playing ? stopGame() : closeGames()));
-$("greload").addEventListener("click", () => { if (playing) playGame(playing, playCompat); });
-$("gcompat").addEventListener("click", () => {
-  if (!playing) return;
-  toast(playCompat ? "Compatibility mode off." : "Compatibility mode on. Use it only if a game won't start or save.");
-  playGame(playing, !playCompat);
-});
-$("gfull").addEventListener("click", () => { const f = $("gframe"); if (f.requestFullscreen) f.requestFullscreen().catch(() => {}); });
-$("gframe").addEventListener("load", () => { if ($("gframe").hasAttribute("srcdoc")) { gmsg(""); $("gframe").focus(); } });
+$("gback").addEventListener("click", () => (window.__gamesLoaded && playing ? stopGame() : closeGames()));
 render();
 
 $("home").addEventListener("click", () => { clearTimeout(nav && nav.timer); nav = null; cur = null; viewer.classList.remove("open"); frameEl.src = "about:blank"; window.__sky.start(); });
 $("reload").addEventListener("click", () => { try { frameEl.contentWindow.location.reload(); } catch (e) { frameEl.src = frameEl.src; } });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("modal").hidden) $("modal").hidden = true; else if (e.key === "Escape" && viewer.classList.contains("full")) viewer.classList.remove("full"); else if (e.key === "Escape" && viewer.classList.contains("open")) $("home").click(); });
 
-document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("games").hidden && $("modal").hidden) (playing ? stopGame() : closeGames()); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !$("games").hidden && $("modal").hidden) (window.__gamesLoaded && playing ? stopGame() : closeGames()); });
 
 /* Settings */
 const SKEY = "nova-prox-settings";
